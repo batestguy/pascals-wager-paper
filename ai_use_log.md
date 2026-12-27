@@ -13,5 +13,4 @@ For the disclosure statement. Tool: Claude (Claude Code, model Claude Opus 5.6).
 | 2026-12-27 | Reworded the AI declaration, cover letter, title page and README to match the author's account | Stated that the AI worked under the author's directions and from the author's earlier draft, to make improvements, write code and correct the English |
 | 2026-12-27 | Shortened the declaration in `paper.md` as instructed; advised keeping the sentence on Sections 5–7, the proofs and the text | Chose the shorter wording, which leaves out that sentence, the literature search and the critical reports |
 | 2026-12-27 | Added one sentence to the declaration, on Sections 5–7, the proofs and the text; expanded the README (argument, objections, what is new) | Approved adding the sentence; asked for the repository to be updated |
-
-**Before submission the author must** check each proof by hand, decide the thesis, read the main sources, and approve the disclosure wording.
+| 2026-12-27 | Filled in the journal's submission form and pressed Submit | Created the account, ticked the journal's declaration, was shown the letter's statements and told the AI to submit |

@@ -4,7 +4,7 @@ A philosophy paper, with proofs and a checking script, about one reply to the ma
 *"No tradition proclaims a god who rewards non-belief, so we can ignore that possibility."*
 The paper asks how much that silence is worth **as evidence**.
 
-**Status (2026-12-27):** submission copy prepared. Not submitted, not peer reviewed.
+**Status (2026-12-27):** submitted to a journal. Not yet peer reviewed.
 Read it: [PDF](submission/manuscript_anonymous.pdf) · [source text](paper.md) · [proofs](formal_core.md)
 
 **Contents:** [The idea](#the-idea) · [The argument](#the-argument-in-six-steps) · [Main results](#main-results) · [The model](#the-model) · [Calculations](#the-calculations-step-by-step) · [Where each number comes from](#where-each-number-comes-from) · [Objections](#objections-the-paper-answers) · [Earlier work](#what-is-new-and-what-is-not) · [Run it](#run-it-yourself) · [Files](#files) · [Limits](#limits) · [AI use](#use-of-ai)

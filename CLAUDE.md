@@ -15,11 +15,11 @@ A philosophy paper on Pascal's Wager ("PW"), written from a statistician's angle
 - `journals.md`: Scopus status, fees and AI policies. `ai_use_log.md`: who did what; update it whenever AI adds content.
 - `sources/README.md`: papers the user still has to download. The PDFs are copyrighted and ignored by git; never commit them.
 
-## Status: submission copy built, author checks outstanding
+## Status: submitted to TheoLogica 2026-12-27; do not edit the paper until the journal replies
 
 On 2026-12-27 the user chose to submit on the basis of abstracts and second-hand reports where full texts are not free. So `paper.md` cites those works only for what was actually seen (`literature_matrix.md`, "How the final copy uses them"). Do not add detail about them without the full text, and never write that they were read in full.
 
-Build with `python submission/build.py`, which writes the anonymous Word file, title page, cover letter and supplement. Edit `paper.md` and the `.md` files in `submission/`, never the Word files. The script refuses to build if `paper.md` has open notes. Still for the author: read the proofs, fill in the title page and cover letter. The author states that `Pascal.txt` was written without AI. The AI declaration's wording was approved on 2026-12-27.
+Build with `python submission/build.py`, which writes the anonymous Word file, title page, cover letter and supplement. Edit `paper.md` and the `.md` files in `submission/`, never the Word files. The script refuses to build if `paper.md` has open notes. The title page and cover letter in this repository stay as blank templates. The author states that `Pascal.txt` was written without AI. The AI declaration's wording was approved on 2026-12-27.
 
 ## The argument
 
