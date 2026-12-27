@@ -6,16 +6,18 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 A philosophy paper on Pascal's Wager ("PW"), written from a statistician's angle for a Scopus-listed journal with no fee. The only code is one checking script.
 
-- `Pascal.txt`: the original draft. **Never edit it.** The redraft is `paper.md` (third draft, 2026-12-27, after three internal referee rounds).
+- `Pascal.txt`: the original draft. **Never edit it.** The redraft is `paper.md` (submission copy, 2026-12-27, after three internal referee rounds).
 - `formal_core.md`: definitions, results, proofs. The authority on what the paper may claim.
 - `checks/symmetry_check.py`: run `python checks/symmetry_check.py` from the root. Standard library only, exact arithmetic, about 2 seconds, exits non-zero on failure, rewrites `checks/results.json`. **Every number in the paper must come from it.**
 - `literature_matrix.md`: what others have published, how each source was read, and the go/no-go gate.
 - `journals.md`: Scopus status, fees and AI policies. `ai_use_log.md`: who did what; update it whenever AI adds content.
 - `sources/README.md`: papers the user still has to download. The PDFs are copyrighted and ignored by git; never commit them.
 
-## Gate: drafted, not ready to submit
+## Status: submission copy built, author checks outstanding
 
-On 2026-12-27 the user chose to draft from freely available sources. Do not submit until every `CHECK` comment in `paper.md` is cleared against the text of the source (Wang, Neiva, Pasternack, Saka 2001, Mougin & Sober, Oppy 2006, Murray 1993, Sober 2009).
+On 2026-12-27 the user chose to submit on the basis of abstracts and second-hand reports where full texts are not free. So `paper.md` cites those works only for what was actually seen (`literature_matrix.md`, "How the final copy uses them"). Do not add detail about them without the full text, and never write that they were read in full.
+
+Build with `python submission/build.py`, which writes the anonymous Word file, title page, cover letter and supplement. Edit `paper.md` and the `.md` files in `submission/`, never the Word files. The script refuses to build if `paper.md` has open notes. Still for the author: read the proofs, fill in the title page and cover letter, approve the AI declaration.
 
 ## The argument
 

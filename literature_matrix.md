@@ -1,6 +1,6 @@
 # Literature matrix
 
-Started 2026-12-27. **Gate status: OPEN.** Provisional view below; it needs the unread papers.
+Started 2026-12-27. **Gate waived by the user on 2026-12-27**: submit on what is freely available. Novelty is therefore not established against the unread papers.
 
 "How read" matters. Nothing marked *abstract* or *second-hand* may be cited for a detail until the text is checked.
 Parts 1–6 are the parts of the plan; section numbers are those of `formal_core.md`.
@@ -74,3 +74,20 @@ Rewrite from scratch or quote with a page number. Compare against the full text 
 - Searches run 2026-12-27: many-gods symmetry and invariance; mugging and symmetric cancellation; Wang; imprecise priors;
   cluelessness; Mougin & Sober; Martin; testimony and missing advocates. No permutation or invariance theorem about the Wager was found.
   That is absence from a web search, not proof that none exists.
+
+## How the final copy uses them (2026-12-27)
+
+| Work | Seen | Cited for |
+|---|---|---|
+| Wang 2026 | Abstract, quoted in search results | Main thesis only |
+| Pasternack 2012; Saka 2001; Jackson & Rogers 2019; Oppy 2026 | Abstracts | Main thesis only |
+| Neiva 2026 | Title only | That he treats the Wager as a decision under ignorance |
+| Oppy 2006, 250-51 | Reported by Wenmackers, read directly | The paired gods |
+| Mougin & Sober 1994 | Reported by Chen & Rubio, read directly | Likeness of the models |
+| Schlesinger 1994 | Reported by Hajek 2003, read directly | The probability rule |
+| Sober 2009 | Reported by Strevens 2009, read directly | Law of likelihood and absence |
+| Murray 1993 | Search summary; details in the Stanford Encyclopedia bibliography | Main thesis only |
+| Jordan; Martin 1975, 1990; Mackie 1982 | Reported by Saka's encyclopedia article, read directly | Named through Saka |
+| Bartha 2007; Bostrom 2009 | Not read; well-known content | Relative utilities; the mugger example |
+
+Publication details and DOIs were checked in Crossref. Exceptions: Murray and Schlesinger have no DOI; the two encyclopedia entries and the two Gutenberg books are linked directly.
