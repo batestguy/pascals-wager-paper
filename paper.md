@@ -214,7 +214,7 @@ All numerical values in the text were computed in exact arithmetic by a short sc
 
 ## Declaration on the use of AI
 
-A large language model (Claude Opus 5.6, Anthropic) was used extensively in preparing this paper. Working from an earlier draft supplied by the author, which contained the envelope example and a first version of the argument, it searched and summarised the literature, proposed the analysis of labels in Sections 5–7, drafted the proofs and the checking script, drafted and revised the text, and produced critical reports on successive drafts. The author directed the work and takes full responsibility for the content.
+I used a large language model (Claude Opus 5.6, Anthropic) extensively in preparing this paper. It worked under my direction and from my earlier draft, which contained the envelope example, the point that an unverified promise does not establish the reward it describes, and the conditional conclusion. The model was used to improve and extend that draft, to write the checking script, and to correct and edit my English. It also proposed the analysis in Sections 5–7 and drafted the proofs and much of the text. I directed the work and take full responsibility for the content.
 
 ## References
 

@@ -14,4 +14,4 @@
 
 **Acknowledgements:** [Optional]
 
-**Use of AI:** A large language model (Claude Opus 5.6, Anthropic) was used extensively. The declaration in the manuscript gives details.
+**Use of AI:** A large language model (Claude Opus 5.6, Anthropic) was used extensively, under the author's direction and from the author's earlier draft, to improve and extend the argument, write the checking script and correct the English. The declaration in the manuscript gives details.

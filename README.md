@@ -7,7 +7,7 @@ The paper asks how much that silence is worth **as evidence**.
 **Status (2026-12-27):** submission copy prepared. Not submitted, not peer reviewed.
 Read it: [PDF](submission/manuscript_anonymous.pdf) · [source text](paper.md) · [proofs](formal_core.md)
 
-**Contents:** [The idea](#the-idea) · [Main results](#main-results) · [The model](#the-model) · [Calculations](#the-calculations-step-by-step) · [Where each number comes from](#where-each-number-comes-from) · [Run it](#run-it-yourself) · [Files](#files) · [Limits](#limits) · [AI use](#use-of-ai)
+**Contents:** [The idea](#the-idea) · [The argument](#the-argument-in-six-steps) · [Main results](#main-results) · [The model](#the-model) · [Calculations](#the-calculations-step-by-step) · [Where each number comes from](#where-each-number-comes-from) · [Objections](#objections-the-paper-answers) · [Earlier work](#what-is-new-and-what-is-not) · [Run it](#run-it-yourself) · [Files](#files) · [Limits](#limits) · [AI use](#use-of-ai)
 
 ## The idea
 
@@ -17,6 +17,17 @@ Imagine sealed envelopes. Many say on the outside, "choose me and be rewarded fo
 2. **Silence.** Would the promise we *do not* see have reached us if it were true?
 
 There are reasons to expect the silence either way. Nobody can follow a religion without hearing of it, but anyone can stay out of one. And "join us and be rewarded" is easier to hand down than "stay out and be rewarded". So the silence may be evidence for the Wager's side, but it is weaker than it looks, and it cannot rule the unproclaimed god out.
+
+## The argument in six steps
+
+1. **The Wager.** Pascal argued that if reason cannot settle whether God exists, you should still take up religion, because the possible reward is endless.
+2. **The many-gods objection.** There could also be a god who rewards those who take up *no* religion. If that god is as probable as the others, the Wager gives no advice.
+3. **The usual reply.** Real traditions promise rewards for faith. Nobody proclaims a god who rewards non-belief, so that god can be set aside.
+4. **What the paper does.** It treats that reply as a claim about evidence, and measures it with one number, the **label ratio**. The ratio is voice multiplied by silence.
+5. **What it finds.** The ratio has an upper limit. It is large only if a true promise to non-believers would very probably have reached us, or if religious promises would hardly ever arise and last unless true. The paper gives reasons to doubt both.
+6. **What follows.** The reply may be real evidence, but it is limited and open to dispute. The Wager was meant to work without settling questions of evidence, and here it needs one settled.
+
+The conclusion is conditional: **anyone with good independent reasons to think a religion likelier than the unproclaimed god may still be right to wager.**
 
 ## Main results
 
@@ -193,6 +204,28 @@ Every number is computed in exact fractions by [`checks/symmetry_check.py`](chec
 
 `formal_core.md` numbers its results differently from the paper; the check names follow `formal_core.md`. Checks with random examples illustrate the proofs and do not replace them.
 
+## Objections the paper answers
+
+| Objection | Short answer (Sections 6.3 and 8 of the paper) |
+|---|---|
+| A god who hides its rewards is made up to fit the facts | Agreed, that lowers its probability. But two of the three reasons for silence do not need a hiding god: nobody has to be told, and the promise would be hard to hand down |
+| Religions offer more than promises: miracles, prophecies, experience | If that evidence is good, it counts. The case then rests on the evidence and not on the Wager |
+| Nobody can say how likely a god is to announce its terms | Agreed. But then the reply to the many-gods objection rests on a disputed premise too |
+| Invented gods can be ruled out by the form of the Wager | Not shown to be impossible. But on its face, a god who rewards non-belief has the same form as the others |
+| This is only the many-gods objection again | It is about a *reply* to that objection, and what that reply is worth |
+| Pascal says honest doubt is really passion, not lack of evidence | That is a further claim about the doubter. The Wager does not establish it |
+
+## What is new, and what is not
+
+**Not new, and credited in the paper:**
+
+- Pairing each god with an opposite one, so that the Wager gives no advice: Martin (1983), Oppy (2006), Wenmackers (2018).
+- The best choice depends on how probable you think each god is: Mougin and Sober (1994), Chen and Rubio (2020).
+- Infinite rewards make very different bets look equal: discussed by Hájek (2003), among others.
+- Using unmentioned possibilities against Pascal's mugging: Hiller and Hasan (2025).
+
+**Offered as the paper's contribution:** treating "no tradition teaches it" as evidence with two separate parts, voice and silence, and setting upper limits on its strength. This was not found in the sources consulted, but several were not read in full, so this is **not** a firm claim to be first. Full references are in [`paper.md`](paper.md#references).
+
 ## Run it yourself
 
 The checks need Python 3.9 or later and nothing else. They take a few seconds, use a fixed seed, and exit with an error if any check fails.
@@ -237,7 +270,7 @@ python submission/build.py
 
 ## Use of AI
 
-A large language model (Claude Opus 5.6, Anthropic) was used extensively, including for the central analysis, the proofs, the script and the text. The paper contains a declaration, and `ai_use_log.md` has the details. No independent expert has yet checked the proofs.
+A large language model (Claude Opus 5.6, Anthropic) was used extensively, under the author's direction and from the author's earlier draft ([`Pascal.txt`](Pascal.txt)). It improved and extended the argument, wrote the script and corrected the English. It also proposed the central analysis (Sections 5–7 of the paper), drafted the proofs and much of the text, searched and summarised the literature, and wrote critical reports on successive drafts. The paper contains a declaration, and `ai_use_log.md` has the details. No independent expert has yet checked the proofs.
 
 ## Licence
 

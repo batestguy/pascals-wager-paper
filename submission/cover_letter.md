@@ -8,7 +8,7 @@ Defenders of Pascal's Wager often reply to the many-gods objection by pointing o
 
 The text is under 10,000 words and has been prepared for blind review. A short script that reproduces every calculation is supplied as a supplementary file.
 
-I wish to be open about the use of artificial intelligence. A large language model was used extensively, including in developing the central analysis, the proofs and the text. A declaration in the manuscript gives the details. I could not find a policy on this in your guidelines, and I would be grateful to know if you need anything further.
+I wish to be open about the use of artificial intelligence. A large language model worked under my direction and from my earlier draft. I used it to improve and extend the argument, to write the checking script and to correct my English. Its contribution was substantial and includes the central analysis, the proofs and much of the text. A declaration in the manuscript gives the details. I could not find a policy on this in your guidelines, and I would be grateful to know if you need anything further.
 
 The paper has not been published and is not under consideration elsewhere.
 
