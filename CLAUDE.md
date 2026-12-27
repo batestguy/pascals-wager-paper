@@ -6,22 +6,23 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 A philosophy paper on Pascal's Wager ("PW"), written from a statistician's angle for a Scopus-listed journal with no fee. The only code is one checking script.
 
-- `Pascal.txt`: the original draft. **Never edit it.** The redraft goes in `paper.md` (not started).
+- `Pascal.txt`: the original draft. **Never edit it.** The redraft is `paper.md` (second draft, 2026-12-27, after one internal referee round).
 - `formal_core.md`: definitions, results, proofs. The authority on what the paper may claim.
 - `checks/symmetry_check.py`: run `python checks/symmetry_check.py` from the root. Standard library only, exact arithmetic, about 2 seconds, exits non-zero on failure, rewrites `checks/results.json`. **Every number in the paper must come from it.**
 - `literature_matrix.md`: what others have published, how each source was read, and the go/no-go gate.
 - `journals.md`: Scopus status, fees and AI policies. `ai_use_log.md`: who did what; update it whenever AI adds content.
 - `sources/README.md`: papers the user still has to download. The PDFs are copyrighted and ignored by git; never commit them.
 
-## Gate: no full redraft yet
+## Gate: drafted, not ready to submit
 
-The redraft waits until the user has downloaded the first five papers in `sources/README.md`, they have been read, and the user has settled the thesis. As of 2026-12-27 the gate is open (not passed).
+On 2026-12-27 the user chose to draft from freely available sources. Do not submit until every `CHECK` comment in `paper.md` is cleared against the text of the source (Wang, Neiva, Pasternack, Saka 2001, Mougin & Sober, Oppy 2006, Jordan 2006, Murray 1993, Sober 2009).
 
 ## The argument
 
 - **Target:** the expectation form of the Wager, not Pascal's pastoral remarks.
-- **Planned thesis:** Wang (2026) says there is no neutral calculator; we show what one would have to conclude, and how little it takes to push it either way.
-- **Proposed change of emphasis, not yet approved by the user:** symmetry and fragility are anticipated (Wenmackers 2018; Oppy 2006; Martin 1983; Chen & Rubio; Hiller & Hasan). Lead instead with the likelihood ratio `λ` in Prop. 1b, including the *missing* label for rewarded non-belief.
+- **Thesis:** the reply "no tradition proclaims a god who rewards non-belief" is evidence of limited strength. It is a likelihood ratio, voice x silence. Promises that reward joining create their own carriers; promises that reward staying out do not. The user told Claude to proceed on this; they have not yet said so in their own words.
+- **Not claimed as new:** symmetry and fragility (Wenmackers 2018; Oppy 2006; Martin 1983; Chen & Rubio; Hiller & Hasan).
+- **Do not reintroduce:** that silence is "just what we should expect" from *every* god who rewards non-belief; that Pascal cannot object because his God hides (see §§194, 236, 430); that stakes *never* affect direction; that uncertainty about `λ` gives "no instruction".
 - **Scope limits:** conditional conclusion (wagering may be rational given `p_i > p_0` for good reasons); does not rest on infinite utility being incoherent.
 
 ## Two claims in `Pascal.txt` are false; do not carry them over

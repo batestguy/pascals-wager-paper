@@ -18,7 +18,7 @@ Behind a paywall (library, or email the author for a copy):
 7. Saka 2001: https://doi.org/10.1017/S0034412501005686
 8. Mougin & Sober 1994: https://doi.org/10.2307/2216065
 9. Pasternack 2018 (chapter): https://doi.org/10.1017/9781316850398.009
-10. Oppy 2006, *Philosophical Perspectives on Infinity*, pp. 249-51
+10. Oppy 2006, *Arguing about Gods*, pp. 249-51 (not his other 2006 book)
 
 Later, for citation checks: Oppy 2018 (free, https://philpapers.org/archive/OPPIIP-3.pdf); Bartha 2007; Bartha 2012; Schlesinger 1994; Martin 1983 (journal version).
 

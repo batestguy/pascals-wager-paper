@@ -138,7 +138,29 @@ def main():
     check("P1d_lambda_bound", ok, trials=300, b_half_s_90pct=1 / (F(1, 2) * F(9, 10)),
           b_half_s_half=1 / (F(1, 2) * F(1, 2)), b_90_s_90=1 / (F(9, 10) * F(9, 10)))
     # Upper bound on the silence factor: 1 / (1 - alpha0).
-    check("P1c_silence_bound_table", True, **{f"alpha0_{x}pct": 1 / (1 - F(x, 100)) for x in (1, 10, 50, 90, 99)})
+    # Computed from Bayes with silence certain under i, not from the bound itself.
+    tab = {}
+    for x in (1, 10, 50, 90, 99):
+        spoke = F(x, 100)
+        before, after = F(1, 2) / F(1, 2), (F(1, 2) * 1) / (F(1, 2) * (1 - spoke))
+        tab[f"announce_{x}pct"] = after / before
+    check("P1c_silence_bound_table", all(tab[f"announce_{x}pct"] * (100 - x) == 100 for x in (1, 10, 50, 90, 99)), **tab)
+    # Two kinds of god rewarding non-belief: reticent (weight h, silent w.p. sH)
+    # and open (always announces). Silence on schedule 0 = h * sH.
+    h, sH, b = F(1, 2), F(9, 10), F(1, 2)
+    s_mix = h * sH + (1 - h) * 0
+    check("P1e_mixed_silence", 1 / s_mix == F(20, 9) and 1 / (b * s_mix) == F(40, 9),
+          silence_at_most=1 / s_mix, label_ratio_at_most=1 / (b * s_mix))
+    # Uncertain label ratio in [0.9, 1.1], equal priors, 5 religions: rules disagree.
+    worst, better = {}, set()
+    for L in (F(9, 10), F(11, 10)):
+        q0, qi = 1 / (1 + n * L), L / (1 + n * L)
+        e0, ei = q0 * R - (1 - q0) * P, qi * R - (1 - qi) * P
+        worst["nonbelief"] = min(worst.get("nonbelief", e0), e0)
+        worst["religion"] = min(worst.get("religion", ei), ei)
+        better.add(ei > e0)
+    check("P1f_imprecise_ratio", better == {True, False} and worst["religion"] > worst["nonbelief"],
+          worst_nonbelief=worst["nonbelief"], worst_religion=worst["religion"])
     L = F(101, 100)
     edge = (L - 1) / (1 + n * L) * (R + P)
     check("P1b_example_lambda_1.01", edge > 0, edge_of_belief_over_nonbelief=edge)
@@ -160,6 +182,22 @@ def main():
         q = symmetrise(random_prior(rng, 4), C4)
         ok &= all(law(q, a) == law(q, 0) for a in range(4))
     check("T2_cyclic_group_suffices", ok, trials=100)
+    # Cyclic symmetry is NOT enough for rules that compare acts state by state:
+    # marginals agree, yet act 0 beats act 1 in 3 of 4 states.
+    rot = [act_on(g, (F(3), F(2), F(1), F(0))) for g in C4]
+    wins = sum(s[0] > s[1] for s in rot)
+    same = sorted(s[0] for s in rot) == sorted(s[1] for s in rot)
+    check("T2_cyclic_pairwise_counterexample", same and wins == 3, wins_of_4=wins)
+    # Under full symmetry the joint law of (s[a], s[b]) equals that of (s[b], s[a]).
+    ok = True
+    for _ in range(30):
+        q = symmetrise(random_prior(rng, 4), S4)
+        c, d = defaultdict(F), defaultdict(F)
+        for s, pr in q.items():
+            c[(s[0], s[1])] += pr
+            d[(s[1], s[0])] += pr
+        ok &= c == d
+    check("T2_full_symmetry_pairwise", ok, trials=30)
     # Break-test: without symmetrising, the check must be able to fail.
     ties = sum(len({eu(random_prior_i, a) for a in range(4)}) == 1
                for random_prior_i in (random_prior(rng, 4) for _ in range(200)))
@@ -202,6 +240,21 @@ def main():
         ok &= all(eu(d, i) - eu(d, j) == (p[i] - p[j]) * (r + pen)
                   for i in range(m) for j in range(m))
     check("P4_stakes_cancel_from_ranking", ok, trials=300)
+
+    # Prop 4g. Unequal stakes: schedule k pays x_k to act k and y_k to all others.
+    # EU(a) - EU(b) = p_a D_a - p_b D_b with D_k = x_k - y_k.
+    ok = True
+    for _ in range(200):
+        m = rng.randint(2, 6)
+        w = [rng.randint(1, 50) for _ in range(m)]
+        y = [rng.randint(-500, 500) for _ in range(m)]
+        D = [rng.randint(1, 900) for _ in range(m)]
+        e = [sum(F(w[k], sum(w)) * (y[k] + (D[k] if k == a else 0)) for k in range(m)) for a in range(m)]
+        ok &= all(e[a] - e[c] == F(w[a] * D[a] - w[c] * D[c], sum(w)) for a in range(m) for c in range(m))
+    check("P4g_unequal_stakes", ok, trials=200)
+    # Worldly cost 2, lambda 1.01, equal priors: total stakes decide only against the cost.
+    lead = {T: (F(101, 100) - 1) / (1 + 5 * F(101, 100)) * T - 2 for T in (100, 2000)}
+    check("C4d_cost_example", lead[100] < 0 < lead[2000], net_100=lead[100], net_2000=lead[2000])
 
     # Cor 4a. Weight eps on 'non-belief rewarded' flips the exception at 1/(n+1).
     def gap(eps, n, R, P):  # EU(non-belief) - EU(religion)
@@ -247,7 +300,12 @@ def main():
             ok &= all(v[star] - v[a] == eps * (R + P) for a in range(n + 1) if a != star)
     check("P5_any_tilt_any_winner", ok)
     eps = F(1, 10**6)
-    check("P5_example", True, tilt=eps, edge_stakes_2e3=eps * 2000, edge_stakes_2e12=eps * 2 * 10**12)
+    ex = []
+    for stake in (10**3, 10**12):
+        d = {matching(k, n + 1, stake, stake): (1 - eps) / (n + 1) for k in range(n + 1)}
+        d[matching(1, n + 1, stake, stake)] += eps
+        ex.append(eu(d, 1) - eu(d, 0))
+    check("P5_example", ex == [F(1, 500), 2 * 10**6], tilt=eps, edge_stakes_2e3=ex[0], edge_stakes_2e12=ex[1])
 
     # Prop 6. Infinite reward, finite penalty, unequal priors.
     INF = float("inf")

@@ -70,9 +70,17 @@ This allows traditions to copy each other.
 *Proof.* By the chain rule the common factor cancels, leaving `P(i's label | others, i)/b <= 1/b`. ∎ Check: `P1d_lambda_bound`.
 Example: `b = 1/2`, `s = 9/10` gives `λ <= 20/9`. Only small `b` or small `s` can make `λ` large.
 
-**The self-silencing point.** A god who rewards *honest* non-belief has a reason not to announce it: the announcement gives
-evidence against non-belief and a motive to fake it. That hypothesis itself predicts silence, so `s` is near 1 and `S` near or below 1.
-Cost: a hypothesis chosen because it predicts silence may deserve a lower prior. That moves the dispute to `p_0`, which the Wager does not supply either.
+**Why `s` is not small (two reasons, revised after the referee report).**
+1. *No carriers.* A label is kept alive by a community. A promise that rewards joining creates one; a promise that rewards not joining
+   does not. This needs no assumption about what a god would do. It is the main argument.
+2. *Reticent gods.* A god who values belief proportioned to evidence has reason not to advertise a reward. This holds only for *some* gods
+   under schedule 0, so `s` is a weighted average. It is a likelihood claim, not a proof that `s` is near 1.
+
+Example: half the weight on gods who always speak, half on gods silent 9 times in 10: `s = 9/20`, `S <= 20/9`; with `b = 1/2`,
+`λ <= 40/9`. Check: `P1e_mixed_silence`.
+
+**Prop. 1f (uncertain ratio).** With equal priors, 5 religions, payoffs ±1000 and `λ` anywhere in [0.9, 1.1], neither act is better on every
+admissible value, but the worst case favours religion (-673 against -692). So "no verdict" depends on the choice rule. Check: `P1f_imprecise_ratio`.
 
 *Assumptions a referee will attack:* independence of labels given the truth (traditions copy each other);
 a common `α, β` for all religions (a defender will say some have better testimony). Dropping the second gives each
@@ -89,7 +97,7 @@ the probability that `(s(b), M(s))` takes a given value equals the probability t
 As `s'` has distribution `p`, that is the probability for `(s(a), M(s))`. ∎
 Checks: `T2_identical_laws_random_payoffs`, `T2_cyclic_group_suffices`.
 
-**Cor. 2a.** Any rule that scores an act by its payoff distribution, or by its regret distribution, gives
+**Cor. 2a.** Any rule that scores an act by its *own* payoff distribution, or its *own* regret distribution, gives
 `a` and `b` the same score. This covers expected utility, maximin, quantile and risk-weighted rules, and minimax regret.
 Infinite payoffs need no special treatment: where expected utility is undefined, it is undefined for both.
 
@@ -97,6 +105,9 @@ Infinite payoffs need no special treatment: where expected utility is undefined,
 problem `D` is unchanged by `G`, then `C(D)` is a union of orbits. If `G` can move any act to any other (it is
 *transitive*), `C(D)` is all of `A` or empty.
 *Proof.* `C(D) = C(g·D) = g·C(D)` for all `g`. ∎
+
+Transitivity is enough for Cor. 2b and for rules that score acts one at a time. Laws of *pairs* of acts need full symmetry: with the four
+rotations of (3,2,1,0), act 0 beats act 1 in 3 states of 4. Checks: `T2_cyclic_pairwise_counterexample`, `T2_full_symmetry_pairwise`.
 
 **Cor. 2c (the tie).** If `G` is transitive, no act is uniquely best. Example with 5 gods plus a schedule rewarding
 non-belief, equal odds, `R = P = 1000`: every act is worth -2000/3. Check: `T2_full_symmetry_tie`.
@@ -138,7 +149,11 @@ about that inequality, not only about zero.**
 *Proof.* The acts differ only under schedules `a` and `b`, where the differences are `+(R+P)` and `-(R+P)`. ∎
 Check: `P4_stakes_cancel_from_ranking`.
 
-So the stakes set the *size* of the gap and never its *direction*. The ranking of acts is the ranking of probabilities.
+**General form (4g).** If schedule `k` pays `Δ_k` more to act `k` than to the others, `EU(a) - EU(b) = p_aΔ_a - p_bΔ_b`. Only *relative* stakes matter;
+a common scale cancels. Check: `P4g_unequal_stakes`. Against a worldly cost `c` the scale does matter: with `λ = 1.01`, equal odds and `c = 2`, belief
+loses when `R+P = 100` and wins when it is 2000. Check: `C4d_cost_example`.
+
+So, with equal stakes and no worldly cost, the stakes set the *size* of the gap and never its *direction*. The ranking of acts is the ranking of probabilities.
 This is special to equal stakes; with different `R_k` or `P_k` the stakes can matter.
 
 **Cor. 4a (flip point).** Give schedule 0 weight `ε` and share the rest equally. Non-belief wins if and only if
@@ -181,6 +196,7 @@ that people are neutral. It is that whatever breaks the tie does all the work.
 
 **Prop. 6.** Let `R = +∞`, `P` finite, with `0 · ∞ = 0`.
 (a) Every act with `p_a > 0` has infinite expected utility, *whatever* the other odds. Unequal odds do not break the tie.
+This is for an undifferentiated infinity; surreal or relative utilities do respond to odds (Chen & Rubio; Hájek 2003 §4; Bartha).
 (b) If `P = +∞` too, and both `p_a > 0` and `p_b > 0` for some `b ≠ a`, then `EU(a)` is undefined (`∞ - ∞`).
 (c) If `p_0 = 0`, then for finite `R` the leads over non-belief are in ratio `p_i/p_j` exactly, so also as `R -> ∞`.
 *Proof.* (a), (b) are direct. (c) By Prop. 4 the leads are `p_i(R+P)` and `p_j(R+P)`. ∎

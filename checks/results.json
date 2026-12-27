@@ -26,11 +26,21 @@
     },
     "P1c_silence_bound_table": {
       "pass": true,
-      "alpha0_1pct": "100/99 (~1.0101)",
-      "alpha0_10pct": "10/9 (~1.11111)",
-      "alpha0_50pct": "2",
-      "alpha0_90pct": "10",
-      "alpha0_99pct": "100"
+      "announce_1pct": "100/99 (~1.0101)",
+      "announce_10pct": "10/9 (~1.11111)",
+      "announce_50pct": "2",
+      "announce_90pct": "10",
+      "announce_99pct": "100"
+    },
+    "P1e_mixed_silence": {
+      "pass": true,
+      "silence_at_most": "20/9 (~2.22222)",
+      "label_ratio_at_most": "40/9 (~4.44444)"
+    },
+    "P1f_imprecise_ratio": {
+      "pass": true,
+      "worst_nonbelief": "-9000/13 (~-692.308)",
+      "worst_religion": "-7400/11 (~-672.727)"
     },
     "P1b_example_lambda_1.01": {
       "pass": true,
@@ -55,6 +65,14 @@
       "pass": true,
       "trials": 100
     },
+    "T2_cyclic_pairwise_counterexample": {
+      "pass": true,
+      "wins_of_4": 3
+    },
+    "T2_full_symmetry_pairwise": {
+      "pass": true,
+      "trials": 30
+    },
     "T2_break_test_unsymmetrised": {
       "pass": true,
       "ties_in_200": 0
@@ -77,6 +95,15 @@
     "P4_stakes_cancel_from_ranking": {
       "pass": true,
       "trials": 300
+    },
+    "P4g_unequal_stakes": {
+      "pass": true,
+      "trials": 200
+    },
+    "C4d_cost_example": {
+      "pass": true,
+      "net_100": "-222/121 (~-1.83471)",
+      "net_2000": "158/121 (~1.30579)"
     },
     "C4a_flip_threshold": {
       "pass": true,
