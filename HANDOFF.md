@@ -11,16 +11,16 @@ Updated 2026-12-27. Read this first, then `CLAUDE.md`.
 
 ## Decisions the user has made
 
-- AI declaration: the author's own wording plus one sentence on the AI's part in Sections 5–7, the proofs and the text. The cover letter, title page and README agree with it.
+- AI declaration: the author's own wording plus one sentence on the AI's part in Sections 5–7, the proofs and the text. The cover letter, title page and README agree with it. Do not shorten it without asking.
+- `Pascal.txt` was written without AI (author's statement, 2026-12-27), so the declaration needs no change on that point.
 - Draft from free sources, and accept abstracts where full texts are not free. The paper therefore cites those works for their main point only. Do not say they were read in full.
 - Make this repository public.
 
 ## Waiting on the user
 
 1. Read the paper and the proofs, and say whether they stand behind them.
-2. Confirm how `Pascal.txt` was written. The author approved the AI declaration's wording on 2026-12-27, including the sentence on Sections 5–7, the proofs and the text; do not shorten it again without asking. The declaration calls `Pascal.txt` the author's own earlier draft; if AI helped write that draft, the declaration must say so.
-3. Fill in `submission/title_page.md` and `submission/cover_letter.md`. Do this in a private copy: this repository is public.
-4. Submit through TheoLogica's own site: https://ojs.uclouvain.be/index.php/theologica/about/submissions
+2. Fill in `submission/title_page.md` and `submission/cover_letter.md`. Do this in a private copy: this repository is public.
+3. Submit through TheoLogica's own site: https://ojs.uclouvain.be/index.php/theologica/about/submissions
 
 ## Open risks
 

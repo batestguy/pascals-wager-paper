@@ -19,7 +19,7 @@ A philosophy paper on Pascal's Wager ("PW"), written from a statistician's angle
 
 On 2026-12-27 the user chose to submit on the basis of abstracts and second-hand reports where full texts are not free. So `paper.md` cites those works only for what was actually seen (`literature_matrix.md`, "How the final copy uses them"). Do not add detail about them without the full text, and never write that they were read in full.
 
-Build with `python submission/build.py`, which writes the anonymous Word file, title page, cover letter and supplement. Edit `paper.md` and the `.md` files in `submission/`, never the Word files. The script refuses to build if `paper.md` has open notes. Still for the author: read the proofs, fill in the title page and cover letter, confirm how `Pascal.txt` was written. The AI declaration's wording was approved on 2026-12-27.
+Build with `python submission/build.py`, which writes the anonymous Word file, title page, cover letter and supplement. Edit `paper.md` and the `.md` files in `submission/`, never the Word files. The script refuses to build if `paper.md` has open notes. Still for the author: read the proofs, fill in the title page and cover letter. The author states that `Pascal.txt` was written without AI. The AI declaration's wording was approved on 2026-12-27.
 
 ## The argument
 
