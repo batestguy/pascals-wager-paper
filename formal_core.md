@@ -80,6 +80,9 @@ problem `D` is unchanged by `G`, then `C(D)` is a union of orbits. If `G` can mo
 **Cor. 2c (the tie).** If `G` is transitive, no act is uniquely best. Example with 5 gods plus a schedule rewarding
 non-belief, equal odds, `R = P = 1000`: every act is worth -2000/3. Check: `T2_full_symmetry_tie`.
 
+**Not new as a verdict:** Wenmackers (2018, final section), after Oppy (2006), says symmetric gods neutralise the Wager. What
+may be new is the general form: any name-blind rule, any payoffs, and sets of priors. Check Neiva (2025) first.
+
 Neutrality is *sufficient* for a tie, not necessary. Do not write "if and only if".
 
 **Prop. 2d (ignorance is not equal odds).** Represent ignorance by a set `K` of priors closed under `G`, with
@@ -158,7 +161,7 @@ Checks: `P6_*`.
 
 **So a second draft claim is false.** "A non-neutral prior breaks the tie" fails with infinite reward. An extra rule is
 needed: choose the most probable (Schlesinger 1994) or compare ratios (Bartha 2007). Both then rank by probability, as in
-Prop. 4. *To confirm against both texts.*
+Prop. 4. Schlesinger's rule is confirmed through Hájek (2003, 33); Bartha is still to be checked.
 
 ## 7. What this does not show
 

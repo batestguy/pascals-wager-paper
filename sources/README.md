@@ -1,28 +1,30 @@
-# Papers to download
+# Papers
 
-Save PDFs in this folder. They stay on this computer; version history ignores everything here except this list.
-PhilArchive and Springer refused automated reading, so these need a browser.
+PDFs stay on this computer; version history ignores everything here except this list.
 
-## First: these decide whether the thesis stands
+## Still needed, most important first
 
-1. Wang 2026: https://link.springer.com/article/10.1007/s11153-026-09995-3
-2. Mougin & Sober 1994, *Noûs* 28: 382–395 (JSTOR, DOI 10.2307/2216065)
-3. Saka 2001, "Pascal's Wager and the Many Gods Objection", *Religious Studies* 37
-4. Pasternack 2012 (free): https://philarchive.org/archive/PASTMG
-5. Neiva 2023 (free): https://philarchive.org/archive/NEIPWA-2
+PhilPapers and PhilArchive show a human check, so a person must open these. All five are free:
 
-## Then: needed to answer and cite correctly
+1. Neiva 2025, "Pascal's Wager as a Decision Under Ignorance": https://philpapers.org/archive/NEIPWA-3.pdf
+2. Oppy 2026, on Jackson & Rogers: https://philpapers.org/archive/OPPJAR.pdf
+3. Pasternack 2012: https://philpapers.org/archive/PASTMG.pdf
+4. Jackson & Rogers 2019: https://philpapers.org/archive/JACSPW.pdf
+5. Neiva 2023: https://philarchive.org/archive/NEIPWA-2
 
-6. Jackson & Rogers 2019 (free): https://philarchive.org/archive/JACSPW
-7. Kosonen 2026, "Pascal's Hell": https://onlinelibrary.wiley.com/doi/10.1111/phpe.70019
-8. Neiva 2025, *Erkenntnis* 91
-9. Oppy 2026, *Philosophia Christi* 28
-10. Oppy 2018 (free): https://philpapers.org/archive/OPPIIP-3.pdf
-11. Bartha 2007, *Synthese* 154: 5–52
-12. Bartha 2012, in Chandler & Harrison (eds.), *Probability in the Philosophy of Religion*, 187–206
-13. Schlesinger 1994, in Jordan (ed.), *Gambling on God*, 83–99
-14. Martin 1983, *Religious Studies* 19: 57–64 (journal version, to check quotations)
+Behind a paywall (library, or email the author for a copy):
+
+6. **Wang 2026**: https://link.springer.com/article/10.1007/s11153-026-09995-3
+7. Saka 2001: https://doi.org/10.1017/S0034412501005686
+8. Mougin & Sober 1994: https://doi.org/10.2307/2216065
+9. Pasternack 2018 (chapter): https://doi.org/10.1017/9781316850398.009
+10. Oppy 2006, *Philosophical Perspectives on Infinity*, pp. 249-51
+
+Later, for citation checks: Oppy 2018 (free, https://philpapers.org/archive/OPPIIP-3.pdf); Bartha 2007; Bartha 2012; Schlesinger 1994; Martin 1983 (journal version).
 
 ## Have
 
-- Chen & Rubio, "Surreal Decisions" (arXiv 2111.00862): `chen_rubio/chen_rubio.pdf`
+- `chen_rubio/` Chen & Rubio, "Surreal Decisions" (arXiv 2111.00862)
+- `hajek2003/` Hajek, "Waging War on Pascal's Wager" (ANU repository)
+- `hiller_hasan2023/` Hiller & Hasan, "How to Save Pascal (and Ourselves) From the Mugger" (Cambridge, open access)
+- `infinitesimal2018/` Wenmackers, "Do Infinitesimal Probabilities Neutralize the Infinite Utility in Pascal's Wager?" (KU Leuven repository)
