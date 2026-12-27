@@ -1,0 +1,4 @@
+# Copyrighted papers stay out of history; only the reading list is kept
+sources/*
+!sources/README.md
+__pycache__/

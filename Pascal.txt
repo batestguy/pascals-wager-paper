@@ -1,0 +1,98 @@
+The Thousand-Envelope Argument: A Label-Indeterminacy Diagnosis of Pascal’s Wager
+Imagine 1,000 sealed envelopes. Some have promises written on the outside: “Open me and receive eternal bliss,” “Believe in this envelope and receive infinite reward,” and so on. Others are blank or carry contradictory promises. The claim “believing leads to eternal life” is itself one of the marks on the outside; it is not a peek at the contents. You must choose before opening, and the inscriptions are unverified: anyone could have written them. Only after opening do you learn what is actually inside. The point of the experiment is not that the envelopes are mysterious. The point is that the Wager treats a promissory description as if it were a description of the payoff structure—as if the writing on the outside were a window into the inside.
+
+The strongest version of the objection targets the expectation form of Pascal’s Wager, not Pascal’s pastoral remarks. The Wager asks us to compare acts—believe or fail to believe—across states of the world—God exists or God does not exist—and to assign utilities to the cells. But the infinite cell is not given by “God exists” alone. It is given by a further claim: that God rewards belief with eternal life and penalizes non-belief. Call this the soteriological label. The Wager needs that label to be authoritative, because without it the infinite payoff is not established. Yet the label is precisely what is at issue. The experiment makes this visible: even if the envelope contains a real God, it may not contain the promised reward schedule. “God exists” and “belief yields eternal life” are not the same proposition, and a deistic God, an impersonal absolute, or a karmic order need not honor the promise inscribed on the envelope. The Wager’s first cell is therefore not generic theism; it is a specific soteriology.
+
+Formally, let each religious option 
+i
+i carry a label 
+L
+i
+L 
+i
+​
+  that asserts a payoff schedule: perform act 
+A
+i
+A 
+i
+​
+  and receive an infinite reward if 
+H
+i
+H 
+i
+​
+ , while other acts receive finite or negative infinite utility. The Wager assumes a single 
+L
+k
+L 
+k
+​
+  is the authoritative schedule and treats all other labels as outside the decision problem. But if the evidence does not establish which label is authoritative, the problem is not one matrix but a family of incompatible matrices. Under 
+H
+i
+H 
+i
+​
+ , 
+A
+i
+A 
+i
+​
+  is maximizing; under 
+H
+j
+H 
+j
+​
+ , 
+A
+i
+A 
+i
+​
+  may be catastrophic. No act is uniquely maximizing across the family. A prior over 
+H
+i
+H 
+i
+​
+  can break the tie only if it is not itself derived from the labels. If the prior comes from the labels, it is circular; if it comes from external evidence, the Wager has ceased to be a self-standing prudential argument. A label-neutral prior is invariant under permutations of the labels, and any such prior leaves the acts symmetric. To break the symmetry, the prior must favor one label over the others—but that preference is the conclusion the Wager was supposed to establish.
+
+Pascal’s own premise that “reason can decide nothing here” cuts both ways. If reason cannot decide whether God exists, it cannot license a prior that discriminates among competing infinite-payoff labels. The Wager needs only a positive, non-infinitesimal probability for its favored hypothesis; that much is cheap. What it also needs is a justified ranking among incompatible promises. Positive credence is easy; a justified ranking is not. The Wager’s “reason can decide nothing” premise is therefore self-undermining: it removes the evidential basis for the very tie-breaking it requires.
+
+The standard reply is that the many-gods problem is “formal but not substantive,” because probabilities can break the tie and the Wager gives reason to bet on the true religion rather than on a specific one. But probabilities are not supplied by the Wager; they are prior credences. If they are subjective, any assignment is permitted, including one that makes a particular label unique—and then the Wager yields no public recommendation. If they are objective, they require evidence about the reliability of the label, which is exactly the missing premise. The run-off strategy—first use epistemic considerations to narrow the options, then use prudential reasoning—does not escape this. The epistemic stage must assess the credibility of 
+L
+i
+L 
+i
+​
+ ; appeals to tradition, simplicity, testimony, or “genuine options” either beg the question or collapse into prejudice. Recent defenders have called the many-gods objection formal rather than substantive, but Oppy argues that this reply is itself formal and does not touch the objection, and Neiva concludes that the many-gods problem becomes even more challenging under massive uncertainty and requires an additional tie-breaking criterion.
+
+The speech-act point sharpens the diagnosis. A promise is not merely a proposition; it has felicity conditions—speaker authority, sincerity, and the ability to fulfill. An inscription on an envelope has no such standing unless there is an independent reason to treat it as authoritative testimony. The Wager treats the content of the promise as a feature of the world while ignoring the conditions that would make the promise credible. This is a category mistake: it asks us to compare religious options on a single decision matrix, but the entries in that matrix are constituted by practices and testimonies that give “salvation,” “belief,” and “infinite reward” their meaning. The experiment makes the mistake explicit: the writing on the outside is being used as if it were an observation of the inside.
+
+The conclusion is therefore conditional, not categorical. If one already grants 
+L
+k
+L 
+k
+​
+  as authoritative—perhaps through revelation, tradition, religious experience, or independent theological argument—then wagering on 
+A
+k
+A 
+k
+​
+  may be rational. The Wager can function as situated pastoral counsel to someone who already trusts a particular label, and the recent “neutral calculator” diagnosis argues that Pascal’s own project is better read that way than as neutral arbitration among religions. But the Wager cannot be a context-transcendent proof that selects 
+L
+k
+L 
+k
+​
+ . It either assumes the conclusion through a prior over labels, or it remains indeterminate because no label-neutral prior yields a unique maximum. This is stronger than the bare many-gods objection: it locates the problem in the evidential role of the payoff description itself, not merely in the number of competing religions.
+
+The argument also does not depend on the controversial claim that infinite utility is incoherent. Replace eternal life with a finite but enormous reward, and the label problem remains: the reward schedule is still unverified. Infinity adds decision-theoretic noise, but it is not the core defect. The core defect is that the Wager’s matrix is built from promissory labels whose authority is exactly what needs to be established. A thousand envelopes with infinite promises do not give you a thousand reasons to believe; they give you zero independent reasons to prefer one. The correct reaction is not “choose the best bet” but “the decision problem is under-described.”
+
+To develop this into a publishable paper, formalize the symmetry result: any label-neutral prior is permutation-invariant and therefore yields no unique maximizer, while a non-neutral prior encodes the conclusion. Then connect that formal result to the “neutral calculator” diagnosis and to the decision-under-ignorance literature. That would turn the envelope experiment from a vivid intuition pump into a genuine label-indeterminacy argument—one that is stronger than the standard many-gods objection because it targets the evidential status of the payoff description, not merely the plurality of rival gods.
