@@ -10,6 +10,8 @@ Updated 2026-12-27. Read this first, then `CLAUDE.md`.
 - Three rounds by an AI referee; the last found nothing blocking. The final edits after it (Section 2 wording, Table 1, the reply to Pasternack, the AI declaration, references) were checked only by the AI that wrote them.
 - `submission/` holds the anonymous Word and PDF copies, title page, cover letter and supplement. Rebuild with `python submission/build.py`; never edit the Word files directly.
 
+- `video/`: a captioned explainer, 2 min 12 s, 1080p. `explainer_silent.mp4` and `captions.srt` are in git. The version with the author's chosen song is `video/out/explainer_with_music.mp4`, on the author's computer only. Rebuild with `python video/make_video.py --music FILE --credit TEXT` (about 3 minutes); `--preview` gives stills.
+
 ## Decisions the user has made
 
 - AI declaration: the author's own wording plus one sentence on the AI's part in Sections 5–7, the proofs and the text. The cover letter, title page and README agree with it. Do not shorten it without asking.
@@ -24,6 +26,7 @@ Updated 2026-12-27. Read this first, then `CLAUDE.md`.
 
 ## Open risks
 
+- **Song rights.** The song is a commercial recording. Do not commit it or post the version with music without a licence.
 - **Novelty.** Wang 2026, Neiva 2026, Pasternack 2012 and 2018, Saka 2001 and Mougin & Sober 1994 are unread in full. Any could contain the voice/silence idea. Free copies of some are listed in `sources/README.md`, but a person must open them (human check).
 - **AI use.** No AI policy was found in TheoLogica's guidelines; they ask for original research. Keep the disclosure in the paper and the cover letter.
 - **Blind review.** This public repository links the paper's title to the owner's account. The author was told and chose on 2026-12-27 to keep it public.

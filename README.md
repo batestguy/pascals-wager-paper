@@ -5,6 +5,9 @@ A philosophy paper, with proofs and a checking script, about one reply to the ma
 The paper asks how much that silence is worth **as evidence**.
 
 **Status (2026-12-27):** submitted to a journal. Not yet peer reviewed.
+
+Watch it: [2-minute explainer](video/explainer_silent.mp4) (captioned, no sound; [text version](video/captions.srt))
+
 Read it: [PDF](submission/manuscript_anonymous.pdf) · [source text](paper.md) · [proofs](formal_core.md)
 
 **Contents:** [The idea](#the-idea) · [The argument](#the-argument-in-six-steps) · [Main results](#main-results) · [The model](#the-model) · [Calculations](#the-calculations-step-by-step) · [Where each number comes from](#where-each-number-comes-from) · [Objections](#objections-the-paper-answers) · [Earlier work](#what-is-new-and-what-is-not) · [Run it](#run-it-yourself) · [Files](#files) · [Limits](#limits) · [AI use](#use-of-ai)
@@ -252,6 +255,7 @@ python submission/build.py
 | [`submission/`](submission/) | Word and PDF copies, title page, cover letter, supplement, and the script that builds them |
 | [`formal_core.md`](formal_core.md) | Definitions, results and proofs, including some not used in the paper |
 | [`checks/`](checks/) | The checking script and its saved output |
+| [`video/`](video/) | A captioned 2-minute explainer in simple words, its captions, and the script that draws it. Its numbers are checked against `checks/results.json` |
 | [`literature_matrix.md`](literature_matrix.md) | What each source was used for, and how far it was read |
 | [`sources/README.md`](sources/README.md) | Reading list. The papers themselves are copyrighted and not included |
 | [`ai_use_log.md`](ai_use_log.md) | What the AI did and what the author did |

@@ -2,3 +2,6 @@
 sources/*
 !sources/README.md
 __pycache__/
+# Commercial song, and the video that contains it
+*.mp3
+video/out/

@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## What this is
 
-A philosophy paper on Pascal's Wager ("PW"), written from a statistician's angle for a Scopus-listed journal with no fee. The only code is one checking script.
+A philosophy paper on Pascal's Wager ("PW"), written from a statistician's angle for a Scopus-listed journal with no fee. The code is one checking script and one script that draws an explainer video.
 
 - `HANDOFF.md`: current state and next steps. **Read it first; update it at the end of a session.**
 - This repository is public: no personal details, private correspondence or copyrighted PDFs.
@@ -12,6 +12,7 @@ A philosophy paper on Pascal's Wager ("PW"), written from a statistician's angle
 - `formal_core.md`: definitions, results, proofs. The authority on what the paper may claim.
 - `checks/symmetry_check.py`: run `python checks/symmetry_check.py` from the root. Standard library only, exact arithmetic, about 2 seconds, exits non-zero on failure, rewrites `checks/results.json`. **Every number in the paper must come from it.**
 - `literature_matrix.md`: what others have published, how each source was read, and the go/no-go gate.
+- `video/make_video.py`: draws the captioned explainer. Edit the captions in `SCRIPT`; they may claim no more than the paper does. Never commit the song or the version with music.
 - `journals.md`: Scopus status, fees and AI policies. `ai_use_log.md`: who did what; update it whenever AI adds content.
 - `sources/README.md`: papers the user still has to download. The PDFs are copyrighted and ignored by git; never commit them.
 

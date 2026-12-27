@@ -14,3 +14,4 @@ For the disclosure statement. Tool: Claude (Claude Code, model Claude Opus 5.6).
 | 2026-12-27 | Shortened the declaration in `paper.md` as instructed; advised keeping the sentence on Sections 5–7, the proofs and the text | Chose the shorter wording, which leaves out that sentence, the literature search and the critical reports |
 | 2026-12-27 | Added one sentence to the declaration, on Sections 5–7, the proofs and the text; expanded the README (argument, objections, what is new) | Approved adding the sentence; asked for the repository to be updated |
 | 2026-12-27 | Filled in the journal's submission form and pressed Submit | Created the account, ticked the journal's declaration, was shown the letter's statements and told the AI to submit |
+| 2026-12-27 | Wrote the captions and the script for the explainer video, and rendered it | Asked for the video and chose the song |
