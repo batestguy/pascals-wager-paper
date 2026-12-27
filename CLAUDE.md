@@ -6,7 +6,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 A philosophy paper on Pascal's Wager ("PW"), written from a statistician's angle for a Scopus-listed journal with no fee. The only code is one checking script.
 
-- `Pascal.txt`: the original draft. **Never edit it.** The redraft is `paper.md` (second draft, 2026-12-27, after one internal referee round).
+- `Pascal.txt`: the original draft. **Never edit it.** The redraft is `paper.md` (third draft, 2026-12-27, after two internal referee rounds).
 - `formal_core.md`: definitions, results, proofs. The authority on what the paper may claim.
 - `checks/symmetry_check.py`: run `python checks/symmetry_check.py` from the root. Standard library only, exact arithmetic, about 2 seconds, exits non-zero on failure, rewrites `checks/results.json`. **Every number in the paper must come from it.**
 - `literature_matrix.md`: what others have published, how each source was read, and the go/no-go gate.
@@ -15,14 +15,14 @@ A philosophy paper on Pascal's Wager ("PW"), written from a statistician's angle
 
 ## Gate: drafted, not ready to submit
 
-On 2026-12-27 the user chose to draft from freely available sources. Do not submit until every `CHECK` comment in `paper.md` is cleared against the text of the source (Wang, Neiva, Pasternack, Saka 2001, Mougin & Sober, Oppy 2006, Jordan 2006, Murray 1993, Sober 2009).
+On 2026-12-27 the user chose to draft from freely available sources. Do not submit until every `CHECK` comment in `paper.md` is cleared against the text of the source (Wang, Neiva, Pasternack, Saka 2001, Mougin & Sober, Oppy 2006, Murray 1993, Sober 2009).
 
 ## The argument
 
 - **Target:** the expectation form of the Wager, not Pascal's pastoral remarks.
-- **Thesis:** the reply "no tradition proclaims a god who rewards non-belief" is evidence of limited strength. It is a likelihood ratio, voice x silence. Promises that reward joining create their own carriers; promises that reward staying out do not. The user told Claude to proceed on this; they have not yet said so in their own words.
+- **Thesis:** the reply "no tradition proclaims a god who rewards non-belief" is evidence of limited strength. It is a likelihood ratio, voice x silence. Nobody can follow a religion without hearing of it, but anyone can stay out; and promises that reward joining are more easily handed down. The user told Claude to proceed on this; they have not yet said so in their own words.
 - **Not claimed as new:** symmetry and fragility (Wenmackers 2018; Oppy 2006; Martin 1983; Chen & Rubio; Hiller & Hasan).
-- **Do not reintroduce:** that silence is "just what we should expect" from *every* god who rewards non-belief; that Pascal cannot object because his God hides (see §§194, 236, 430); that stakes *never* affect direction; that uncertainty about `λ` gives "no instruction".
+- **Do not reintroduce:** that believers in rewarded non-belief have no reason to seek converts; that the record *is* evidence for the Wager (only upper bounds are proved); that silence is "just what we should expect" from *every* god who rewards non-belief; that Pascal cannot object because his God hides (see §§194, 236, 430); that stakes *never* affect direction; that uncertainty about `λ` gives "no instruction".
 - **Scope limits:** conditional conclusion (wagering may be rational given `p_i > p_0` for good reasons); does not rest on infinite utility being incoherent.
 
 ## Two claims in `Pascal.txt` are false; do not carry them over

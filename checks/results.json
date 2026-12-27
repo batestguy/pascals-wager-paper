@@ -37,6 +37,15 @@
       "silence_at_most": "20/9 (~2.22222)",
       "label_ratio_at_most": "40/9 (~4.44444)"
     },
+    "P1g_transmission_and_reticence": {
+      "pass": true,
+      "transmission_only_silence_max": "2",
+      "reticence_only_silence_max": "20/9 (~2.22222)",
+      "both_silence_max": "40/29 (~1.37931)",
+      "transmission_only_ratio_max": "4",
+      "reticence_only_ratio_max": "40/9 (~4.44444)",
+      "both_ratio_max": "80/29 (~2.75862)"
+    },
     "P1f_imprecise_ratio": {
       "pass": true,
       "worst_nonbelief": "-9000/13 (~-692.308)",
@@ -45,6 +54,11 @@
     "P1b_example_lambda_1.01": {
       "pass": true,
       "edge_of_belief_over_nonbelief": "400/121 (~3.30579)"
+    },
+    "P1h_mirror_lead": {
+      "pass": true,
+      "lead_of_nonbelief": "2000/601 (~3.32779)",
+      "lead_of_belief": "400/121 (~3.30579)"
     },
     "T2_full_symmetry_tie": {
       "pass": true,

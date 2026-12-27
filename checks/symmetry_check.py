@@ -151,6 +151,16 @@ def main():
     s_mix = h * sH + (1 - h) * 0
     check("P1e_mixed_silence", 1 / s_mix == F(20, 9) and 1 / (b * s_mix) == F(40, 9),
           silence_at_most=1 / s_mix, label_ratio_at_most=1 / (b * s_mix))
+    # Silence as 1 - a*tau: a = P(proclaimed), tau = P(lasts to reach us | proclaimed).
+    # Simulated exactly over the four outcomes, then compared with the closed form.
+    def silence_prob(a, tau):
+        return sum(pa * pt for pa, said in ((a, 1), (1 - a, 0)) for pt, kept in ((tau, 1), (1 - tau, 0))
+                   if not (said and kept))
+    half, al = F(1, 2), F(11, 20)  # 11/20 = 1/2 always speak + 1/2 speak 1 time in 10
+    ss = {"transmission_only": silence_prob(F(1), half), "reticence_only": silence_prob(al, F(1)),
+          "both": silence_prob(al, half)}
+    check("P1g_transmission_and_reticence", ss == {"transmission_only": half, "reticence_only": F(9, 20), "both": F(29, 40)},
+          **{k + "_silence_max": 1 / v for k, v in ss.items()}, **{k + "_ratio_max": 1 / (b * v) for k, v in ss.items()})
     # Uncertain label ratio in [0.9, 1.1], equal priors, 5 religions: rules disagree.
     worst, better = {}, set()
     for L in (F(9, 10), F(11, 10)):
@@ -164,6 +174,11 @@ def main():
     L = F(101, 100)
     edge = (L - 1) / (1 + n * L) * (R + P)
     check("P1b_example_lambda_1.01", edge > 0, edge_of_belief_over_nonbelief=edge)
+
+    # The mirror case: prior odds against belief by 1.01^2 with the same ratio 1.01.
+    w0, wi = F(101, 100) ** 2, F(101, 100)
+    back = (w0 - wi) / (w0 + n * wi) * (R + P)
+    check("P1h_mirror_lead", abs(back - edge) < F(1, 20), lead_of_nonbelief=back, lead_of_belief=edge)
 
     # Theorem 2. Full symmetry: exact tie, for arbitrary (not just matching) payoffs.
     full = {matching(k, n + 1, R, P): F(1, n + 1) for k in range(n + 1)}

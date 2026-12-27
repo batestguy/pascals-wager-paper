@@ -70,14 +70,14 @@ This allows traditions to copy each other.
 *Proof.* By the chain rule the common factor cancels, leaving `P(i's label | others, i)/b <= 1/b`. ∎ Check: `P1d_lambda_bound`.
 Example: `b = 1/2`, `s = 9/10` gives `λ <= 20/9`. Only small `b` or small `s` can make `λ` large.
 
-**Why `s` is not small (two reasons, revised after the referee report).**
-1. *No carriers.* A label is kept alive by a community. A promise that rewards joining creates one; a promise that rewards not joining
-   does not. This needs no assumption about what a god would do. It is the main argument.
-2. *Reticent gods.* A god who values belief proportioned to evidence has reason not to advertise a reward. This holds only for *some* gods
-   under schedule 0, so `s` is a weighted average. It is a likelihood claim, not a proof that `s` is near 1.
+**Why `s` is not small (third version, after two referee rounds).** Write `s = 1 - a·t`: `a` = P(proclaimed), `t` = P(lasts as a
+tradition | proclaimed), ignoring false labels for non-belief.
+1. *No need to be told* (lowers `a`). Nobody can follow religion `i` without hearing of it; act 0 needs no announcement.
+2. *Poor transmission* (lowers `t`). Religions are the usual carriers of promises of eternal reward, and they cannot carry one that
+   disadvantages their members. Comparative and empirical, not a law.
+3. *Reticence* (lowers `a`), for *some* gods only.
 
-Example: half the weight on gods who always speak, half on gods silent 9 times in 10: `s = 9/20`, `S <= 20/9`; with `b = 1/2`,
-`λ <= 40/9`. Check: `P1e_mixed_silence`.
+Limits on `λ` at `b = 1/2`: transmission only (`a=1, t=1/2`) 4; reticence only (`a=11/20, t=1`) 40/9; both 80/29. Check: `P1g_transmission_and_reticence`.
 
 **Prop. 1f (uncertain ratio).** With equal priors, 5 religions, payoffs ±1000 and `λ` anywhere in [0.9, 1.1], neither act is better on every
 admissible value, but the worst case favours religion (-673 against -692). So "no verdict" depends on the choice rule. Check: `P1f_imprecise_ratio`.
