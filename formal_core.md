@@ -53,6 +53,27 @@ Reading:
   is evidence against it only if somebody would have written it were it true. Religions have a reason to write
   their labels; nobody has an obvious reason to write that one. It is the same question as publication bias.
 
+**Prop. 1c (no independence needed).** Let `w` be the observed record: every religious label written, no label for
+non-belief. Define `λ_i = P(w | i)/P(w | 0)`. If the label process treats religions alike (its joint law is unchanged when
+religions are swapped), `λ_i` is the same for all `i`. Always,
+
+    λ = V · S,   V = P(religious labels | i) / P(religious labels | 0)                      ("voice")
+                 S = P(no non-belief label | religious labels, i) / P(same | religious labels, 0)   ("silence")
+
+and `S <= 1/s`, where `s = P(no non-belief label | religious labels, 0)`.
+*Proof.* `w` is unchanged by swapping religions, so `P(w | g(i)) = P(g·w | g(i)) = P(w | i)`. The factorisation is the chain
+rule; the numerator of `S` is at most 1. ∎ Check: `P1c_exchangeable_labels`, `P1c_silence_bound_table`.
+This allows traditions to copy each other.
+
+**Prop. 1d (bound).** If the *other* religions' labels are equally likely whether `i` or 0 is true, then `V <= 1/b`, where
+`b = P(i's label is written | the other labels, 0)`. So `λ <= 1/(b s)`.
+*Proof.* By the chain rule the common factor cancels, leaving `P(i's label | others, i)/b <= 1/b`. ∎ Check: `P1d_lambda_bound`.
+Example: `b = 1/2`, `s = 9/10` gives `λ <= 20/9`. Only small `b` or small `s` can make `λ` large.
+
+**The self-silencing point.** A god who rewards *honest* non-belief has a reason not to announce it: the announcement gives
+evidence against non-belief and a motive to fake it. That hypothesis itself predicts silence, so `s` is near 1 and `S` near or below 1.
+Cost: a hypothesis chosen because it predicts silence may deserve a lower prior. That moves the dispute to `p_0`, which the Wager does not supply either.
+
 *Assumptions a referee will attack:* independence of labels given the truth (traditions copy each other);
 a common `α, β` for all religions (a defender will say some have better testimony). Dropping the second gives each
 option its own `λ_i`. That is a real tie-breaker, but it is ordinary evidence, not the Wager.
@@ -126,6 +147,12 @@ This is special to equal stakes; with different `R_k` or `P_k` the stakes can ma
 In words: non-belief wins as soon as "honest non-belief is rewarded" is likelier than *each single* religion. It need not be
 likelier than all of them together.
 
+**Cor. 4c (inclusive gods).** Suppose a true religion rewards *every* believer with chance `q`. With `p_0 = ε` and equal
+religions, non-belief wins if and only if `ε/(1-ε) > (1 + q(n-1))/n`. For 5 gods the flip point is 1/6 at `q = 0`, 3/8 at
+`q = 1/2` and 1/2 at `q = 1`.
+*Proof.* Believing in `i` is rewarded with probability `(1-ε)(1+q(n-1))/n`; compare with `ε` as in Prop. 4. ∎ Check: `C4c_inclusive_flip`.
+**A real concession:** the more generous the gods, the better for the defender.
+
 **Cor. 4b (this life decides).** If the eternal stakes are fully symmetric and belief has worldly cost `c`,
 then non-belief is ahead by exactly `c` (behind, if belief brings a net benefit).
 *Proof.* Prop. 4 with `p_a = p_b`, plus the constant `c`. ∎ Check: `C4b_worldly_cost_decides`.
@@ -170,4 +197,4 @@ Prop. 4. Schlesinger's rule is confirmed through Hájek (2003, 33); Bartha is st
 - Not that exact neutrality describes any real person.
 - Not that infinite utility is incoherent.
 - The matching model leaves out universalist gods, inclusive religions, graded rewards and mixed strategies.
-  Theorem 2 covers the first three if they are neutrally distributed. Props. 3–6 do not.
+  Theorem 2 covers the first three if they are neutrally distributed. Cor. 4c covers one simple kind of inclusive god.

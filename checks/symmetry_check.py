@@ -107,6 +107,38 @@ def main():
         un = [w0 * be**n * (1 - al0)] + [w * al * be ** (n - 1) * (1 - be0) for w in wi]
         ok &= all(un[i + 1] / un[0] == F(wi[i], w0) * lam(al, be, al0, be0) for i in range(n))
     check("P1b_unequal_priors", ok, trials=200)
+    # Prop 1c. No independence: any label process that treats religions alike.
+    # Joint law of n+1 label bits given the truth, symmetrised over religions (n=3).
+    # Checks: lambda equal across religions; lambda = voice x silence (chain rule).
+    ok, spread = True, 0
+    S3 = [(0,) + g for g in permutations(range(1, 4))]
+    for _ in range(40):
+        raw = {}
+        for k in range(4):
+            ws = [rng.randint(1, 30) for _ in range(16)]
+            raw[k] = {tuple((b >> j) & 1 for j in range(4)): F(x, sum(ws)) for b, x in enumerate(ws)}
+        # P(w | k) averaged over swaps: P*(w | k) = mean_g P(g.w | g(k))
+        def lik(w, k):
+            return sum(raw[g[k]][act_on(g, w)] for g in S3) / len(S3)
+        silent, loud = (0, 1, 1, 1), (1, 1, 1, 1)
+        ls = [lik(silent, k) / lik(silent, 0) for k in (1, 2, 3)]
+        ok &= len(set(ls)) == 1
+        spread += len({raw[k][silent] for k in (1, 2, 3)}) > 1
+        both = [lik(silent, k) + lik(loud, k) for k in (0, 1)]
+        voice = both[1] / both[0]
+        silence = (lik(silent, 1) / both[1]) / (lik(silent, 0) / both[0])
+        ok &= ls[0] == voice * silence and silence <= 1 / (lik(silent, 0) / both[0])
+    check("P1c_exchangeable_labels", ok and spread > 0, trials=40, unsymmetrised_differ_in=spread)
+    # Prop 1d. If the other labels are equally likely whether i or 0 is true, then
+    # lambda <= 1/(b s): b = P(i's label | other labels, 0), s = P(silence | labels, 0).
+    ok = True
+    for _ in range(300):
+        b, s, a1, s1 = (F(rng.randint(1, 100), 100) for _ in range(4))
+        ok &= (a1 / b) * (s1 / s) <= 1 / (b * s)
+    check("P1d_lambda_bound", ok, trials=300, b_half_s_90pct=1 / (F(1, 2) * F(9, 10)),
+          b_half_s_half=1 / (F(1, 2) * F(1, 2)), b_90_s_90=1 / (F(9, 10) * F(9, 10)))
+    # Upper bound on the silence factor: 1 / (1 - alpha0).
+    check("P1c_silence_bound_table", True, **{f"alpha0_{x}pct": 1 / (1 - F(x, 100)) for x in (1, 10, 50, 90, 99)})
     L = F(101, 100)
     edge = (L - 1) / (1 + n * L) * (R + P)
     check("P1b_example_lambda_1.01", edge > 0, edge_of_belief_over_nonbelief=edge)
@@ -184,6 +216,19 @@ def main():
             t = F(1, m + 1)
             ok &= gap(t, m, r, pen) == 0 and gap(t + tiny, m, r, pen) > 0 > gap(t - tiny, m, r, pen)
     check("C4a_flip_threshold", ok, n5=F(1, 6), n1000=F(1, 1001))
+
+    # Cor 4c. Inclusive gods: with chance q a true religion rewards every believer.
+    ok, flips = True, {}
+    for m, q in ((5, F(0)), (5, F(1, 2)), (5, F(1)), (1000, F(1, 100)), (1000, F(0))):
+        odds = (1 + q * (m - 1)) / m
+        t = odds / (1 + odds)
+        flips[f"n{m}_q{q}"] = t
+        for eps, sign in ((t, 0), (t + tiny, 1), (t - tiny, -1)):
+            pi = (1 - eps) / m
+            win = pi + q * (m - 1) * pi  # chance that believing in option 1 is rewarded
+            e1, e0 = win * R - (1 - win) * P, eps * R - (1 - eps) * P
+            ok &= (e0 > e1) - (e0 < e1) == sign
+    check("C4c_inclusive_flip", ok, **flips)
 
     # Cor 4b. Full symmetry + worldly cost c of belief: gap is exactly c.
     ok = True

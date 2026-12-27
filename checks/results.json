@@ -12,6 +12,26 @@
       "pass": true,
       "trials": 200
     },
+    "P1c_exchangeable_labels": {
+      "pass": true,
+      "trials": 40,
+      "unsymmetrised_differ_in": 40
+    },
+    "P1d_lambda_bound": {
+      "pass": true,
+      "trials": 300,
+      "b_half_s_90pct": "20/9 (~2.22222)",
+      "b_half_s_half": "4",
+      "b_90_s_90": "100/81 (~1.23457)"
+    },
+    "P1c_silence_bound_table": {
+      "pass": true,
+      "alpha0_1pct": "100/99 (~1.0101)",
+      "alpha0_10pct": "10/9 (~1.11111)",
+      "alpha0_50pct": "2",
+      "alpha0_90pct": "10",
+      "alpha0_99pct": "100"
+    },
     "P1b_example_lambda_1.01": {
       "pass": true,
       "edge_of_belief_over_nonbelief": "400/121 (~3.30579)"
@@ -62,6 +82,14 @@
       "pass": true,
       "n5": "1/6 (~0.166667)",
       "n1000": "1/1001 (~0.000999001)"
+    },
+    "C4c_inclusive_flip": {
+      "pass": true,
+      "n5_q0": "1/6 (~0.166667)",
+      "n5_q1/2": "3/8 (~0.375)",
+      "n5_q1": "1/2 (~0.5)",
+      "n1000_q1/100": "1099/101099 (~0.0108705)",
+      "n1000_q0": "1/1001 (~0.000999001)"
     },
     "C4b_worldly_cost_decides": {
       "pass": true,
