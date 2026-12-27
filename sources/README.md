@@ -28,3 +28,8 @@ Later, for citation checks: Oppy 2018 (free, https://philpapers.org/archive/OPPI
 - `hajek2003/` Hajek, "Waging War on Pascal's Wager" (ANU repository)
 - `hiller_hasan2023/` Hiller & Hasan, "How to Save Pascal (and Ourselves) From the Mugger" (Cambridge, open access)
 - `infinitesimal2018/` Wenmackers, "Do Infinitesimal Probabilities Neutralize the Infinite Utility in Pascal's Wager?" (KU Leuven repository)
+- `strevens2009/` Strevens, "Objective Evidence and Absence: Comment on Sober" (author's version)
+- `jackson2023/` Jackson, "An Epistemic Version of Pascal's Wager" (published 2024)
+- `saka_iep/` Saka, "Pascal's Wager about God" (Internet Encyclopedia of Philosophy); `saka/` is an older printout
+- `pascal_trotter/` Pascal, *Pensées*, tr. Trotter (Project Gutenberg 18269)
+- `hume_enquiry/` Hume, *Enquiry* (Project Gutenberg 9662)

@@ -6,6 +6,8 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 A philosophy paper on Pascal's Wager ("PW"), written from a statistician's angle for a Scopus-listed journal with no fee. The only code is one checking script.
 
+- `HANDOFF.md`: current state and next steps. **Read it first; update it at the end of a session.**
+- This repository is public: no personal details, private correspondence or copyrighted PDFs.
 - `Pascal.txt`: the original draft. **Never edit it.** The redraft is `paper.md` (submission copy, 2026-12-27, after three internal referee rounds).
 - `formal_core.md`: definitions, results, proofs. The authority on what the paper may claim.
 - `checks/symmetry_check.py`: run `python checks/symmetry_check.py` from the root. Standard library only, exact arithmetic, about 2 seconds, exits non-zero on failure, rewrites `checks/results.json`. **Every number in the paper must come from it.**
