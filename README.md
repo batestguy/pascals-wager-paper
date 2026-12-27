@@ -6,7 +6,9 @@ The paper asks how much that silence is worth **as evidence**.
 
 **Status (2026-12-27):** submitted to a journal. Not yet peer reviewed.
 
-Watch it: [2-minute explainer](video/explainer_silent.mp4) (captioned, no sound; [text version](video/captions.srt))
+[![Demo video: five sealed envelopes above the title Who Writes the Envelopes?](video/poster.png)](video/explainer_silent.mp4)
+
+**Demo video:** [watch the 2-minute explainer](video/explainer_silent.mp4) (captioned, no sound; [text version](video/captions.srt))
 
 Read it: [PDF](submission/manuscript_anonymous.pdf) · [source text](paper.md) · [proofs](formal_core.md)
 
