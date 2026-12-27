@@ -71,8 +71,9 @@ This allows traditions to copy each other.
 Example: `b = 1/2`, `s = 9/10` gives `λ <= 20/9`. Only small `b` or small `s` can make `λ` large.
 
 **Why `s` is not small (third version, after two referee rounds).** Write `s = 1 - a·t`: `a` = P(proclaimed), `t` = P(lasts as a
-tradition | proclaimed), ignoring false labels for non-belief.
-1. *No need to be told* (lowers `a`). Nobody can follow religion `i` without hearing of it; act 0 needs no announcement.
+tradition | proclaimed), ignoring non-belief labels that arise without being proclaimed by the god (or taking them as
+independent and equally likely under `i` and 0, so that they cancel from `S`).
+1. *No need to be told* (lowers `a`). A religion must reach people to be followed; nothing need reach anyone for act 0 to be earned.
 2. *Poor transmission* (lowers `t`). Religions are the usual carriers of promises of eternal reward, and they cannot carry one that
    disadvantages their members. Comparative and empirical, not a law.
 3. *Reticence* (lowers `a`), for *some* gods only.
